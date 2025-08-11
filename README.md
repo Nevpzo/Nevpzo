@@ -17,7 +17,3 @@ I'm Nevpzo, a french student currently in my 1st year of a master's degree in Me
 | ------------- | --------------------- |
 | English       | C2 (EF SET certified) |
 | French        | Native language       |
-
-### Profile visitors
-
-![Visitor Count](https://profile-counter.glitch.me/Nevpzo/count.svg)
