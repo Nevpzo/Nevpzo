@@ -20,6 +20,9 @@ An interactive mapping tool for creating polygonal geographical masks and export
 [Deterministic Chaos](https://github.com/Nevpzo/Chaos_Deterministe) - 
 A computational physics project investigating deterministic chaos by simulating particle motion in randomly generated multipolar potential fields and mapping regions of stability and instability.
 
+[Stack Overflow Challenge](https://github.com/Nevpzo/Stackoverflow-challenges) -
+My solutions to some of the [Stack overflow challenges](https://stackoverflow.com/beta/challenges).
+
 <br>
 
 _Keep calm and trust the reanalysis❄️_
