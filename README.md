@@ -1,19 +1,25 @@
 # Hi everyone,👋
 
-I'm Nevpzo, a french student which just graduated a master's in Meteorology, Oceanography and Climate science at _Toulouse University_. I'm working towards getting a PhD in polar climate science.
+I'm a French graduate in Meteorology, Oceanography and Climate Science from _Toulouse University_, currently pursuing a Master's in Climate and Media at _Paris Saclay_.
+
+My main interests lie in polar meteorology, climate dynamics and glaciology. I enjoy working with large geophysical datasets, model outputs and reanalysis products, and building tools to make scientific analysis easier.
+
+Currently looking for a PhD opportunity in polar climate science, meteorology or glaciology.
 
 ## My skills 📜
 
-### Computer magic 💻
+💻 Python · C · MATLAB · Fortran (trying)
 
-- Python
-- C
-- MATLAB
-- Fortran (trying)
+🌐 English C2 (EF SET certified) · French Native
 
-### Languages 🌐
+## My projects
 
-| Language      | Proficiency           |
-| ------------- | --------------------- |
-| English       | C2 (EF SET certified) |
-| French        | Native language       |
+[Mirabelle](https://github.com/Nevpzo/Mirabelle) -
+An interactive mapping tool for creating polygonal geographical masks and exporting them to NetCDF or GeoJSON. Built to simplify exploratory regional analysis of geophysical datasets.
+
+[Deterministic Chaos](https://github.com/Nevpzo/Chaos_Deterministe) - 
+A computational physics project investigating deterministic chaos by simulating particle motion in randomly generated multipolar potential fields and mapping regions of stability and instability.
+
+<br>
+
+_Keep calm and trust the reanalysis❄️_
