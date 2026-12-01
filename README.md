@@ -22,3 +22,5 @@ A computational physics project investigating deterministic chaos by simulating 
 
 [Stack Overflow Challenge](https://github.com/Nevpzo/Stackoverflow-challenges) -
 My solutions to some of the [Stack overflow challenges](https://stackoverflow.com/beta/challenges).
+
+[AoC2026](https://github.com/Nevpzo/AoC2026) - My solutions to the 2026 [Advent of Code](https:/adventofcode.com/2026).
