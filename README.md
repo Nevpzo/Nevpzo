@@ -22,7 +22,3 @@ A computational physics project investigating deterministic chaos by simulating 
 
 [Stack Overflow Challenge](https://github.com/Nevpzo/Stackoverflow-challenges) -
 My solutions to some of the [Stack overflow challenges](https://stackoverflow.com/beta/challenges).
-
-<br>
-
-_Keep calm and trust the reanalysis❄️_
